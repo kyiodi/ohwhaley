@@ -19,3 +19,5 @@ VignetteBuilder: knitr
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/kyiodi/ohwhaley
+BugReports: https://github.com/kyiodi/ohwhaley/issues
